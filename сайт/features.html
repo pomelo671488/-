@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telegraph — Web Beta App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body class="app-body">
+  
+  <div class="app-container">
+    <aside class="app-sidebar">
+      <div class="sidebar-header">
+        <a class="logo" href="index.html">Telegraph _ß</a>
+        <div class="search-box">⌕ Search chats...</div>
+      </div>
+      
+      <div class="chats-list">
+        <div class="app-chat-row active" data-name="Jessica Walker" data-avatar="👩">
+          <span class="mini-avatar">👩</span>
+          <div class="chat-info">
+            <div class="chat-name-row"><b>Jessica Walker</b><small>10:24 AM</small></div>
+            <p>Yes, see you at 7 PM.</p>
+          </div>
+        </div>
+
+        <div class="app-chat-row" data-name="Jack Davis" data-avatar="👨">
+          <span class="mini-avatar">👨</span>
+          <div class="chat-info">
+            <div class="chat-name-row"><b>Jack Davis</b><small>Yesterday</small></div>
+            <p>Can we meet today?</p>
+          </div>
+        </div>
+
+        <div class="app-chat-row" data-name="Emily Rose" data-avatar="👩">
+          <span class="mini-avatar">👩</span>
+          <div class="chat-info">
+            <div class="chat-name-row"><b>Emily Rose</b><small>23 Jun</small></div>
+            <p>Sure, I will call you.</p>
+          </div>
+        </div>
+      </div>
+      <div class="sidebar-footer">
+        <a href="index.html" style="color: var(--muted); text-decoration: none; font-size: 12px;">← Выйти на главную</a>
+      </div>
+    </aside>
+
+    <section class="app-chat-window">
+      <div class="chat-window-header">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <span class="mini-avatar" id="activeChatAvatar">👩</span>
+          <b id="activeChatName">Jessica Walker</b>
+        </div>
+        <span style="font-size: 18px; cursor: pointer; color: var(--muted);">⋮</span>
+      </div>
+
+      <div class="chat-messages-area" id="chatMessages">
+        <div class="message incoming">Hi, how are you doing?</div>
+        <div class="message outgoing">I am good! What about you?</div>
+        <div class="message incoming">Everything is fine. Are we meeting today?</div>
+        <div class="message outgoing">Yes, see you at 7 PM.</div>
+      </div>
+
+      <form class="chat-window-footer" id="sendMessageForm">
+        <input type="text" id="messageInput" placeholder="Write a message..." autocomplete="off" required>
+        <button type="submit" class="send-msg-btn">➤</button>
+      </form>
+    </section>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telegraph — Secure messaging</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <main>
+    <header class="header container">
+      <a class="logo" href="#top">Telegraph</a>
+      <nav class="main-nav">
+        <a href="features.html" class="nav-link">Open Web App</a>
+        <button class="btn btn-small open-modal">Try Beta</button>
+      </nav>
+    </header>
+
+    <section class="hero container" id="top">
+      <div class="hero-copy">
+        <h1>Simple. Secure.<br>Reliable messaging.</h1>
+        <p>
+          It is a long established fact that a reader will be distracted by the
+          readable content of a page when looking at its layout. The point of
+          using Lorem Ipsum.
+        </p>
+        <button class="btn btn-large open-modal">Try Beta</button>
+      </div>
+
+      <div class="hero-art">
+        <div class="orbit orbit-1"></div>
+        <div class="orbit orbit-2"></div>
+        <div class="orbit orbit-3"></div>
+
+        <div class="avatar avatar-1">👩🏻</div>
+        <div class="avatar avatar-2">👨🏽</div>
+        <div class="avatar avatar-3">👩🏾</div>
+        <div class="avatar avatar-4">👨🏻</div>
+
+        <div class="phone phone-left">
+          <div class="phone-notch"></div>
+          <div class="phone-header">Chats <span>⌕</span></div>
+          <div class="chat-row"><span class="mini-avatar">👩</span><div><b>Jessica Walker</b><small>Hey! How are you?</small></div></div>
+          <div class="chat-row"><span class="mini-avatar">👨</span><div><b>Jack Davis</b><small>Can we meet today?</small></div></div>
+          <div class="chat-row"><span class="mini-avatar">👩</span><div><b>Emily Rose</b><small>Sure, I will call you.</small></div></div>
+          <div class="phone-nav"><span>⌂</span><span>◉</span><span>♙</span></div>
+        </div>
+
+        <div class="phone phone-right">
+          <div class="phone-notch"></div>
+          <div class="phone-header">‹ &nbsp; Jessica <span>⋮</span></div>
+          <div class="message incoming">Hi, how are you doing?</div>
+          <div class="message outgoing">I am good! What about you?</div>
+          <div class="message incoming">Everything is fine. Are we meeting today?</div>
+          <div class="message outgoing">Yes, see you at 7 PM.</div>
+          <div class="message-input">Type a message <span>➤</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="platforms container">
+      <article class="platform-card">
+        <div class="platform-icon">🤖</div>
+        <h3>Android</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting.</p>
+        <button class="text-link platform-btn" data-platform="Android">Try Beta For Free <span>☁</span></button>
+      </article>
+
+      <article class="platform-card">
+        <div class="platform-icon">●</div>
+        <h3>iPhone</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting.</p>
+        <button class="text-link platform-btn" data-platform="iPhone">Try Beta For Free <span>☁</span></button>
+      </article>
+
+      <article class="platform-card">
+        <div class="platform-icon">⊞</div>
+        <h3>Mac or Windows</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting.</p>
+        <button class="text-link platform-btn" data-platform="Desktop">Try Beta For Free <span>☁</span></button>
+      </article>
+    </section>
+
+    <section class="cta container">
+      <h2>Let’s Start With Quick App</h2>
+      <p>It is a long established fact that a reader will be distracted by the readable content of a page.</p>
+      <button class="btn btn-large open-modal">Try Beta</button>
+    </section>
+
+    <section class="testimonials container">
+      <div class="testimonials-header">
+        <h2>What Our Users Say</h2>
+        <p>Real feedback from people around the world who switched to Telegraph.</p>
+      </div>
+      
+      <div class="slider-wrapper">
+        <button class="slider-btn prev-btn" id="prevBtn" aria-label="Назад">‹</button>
+        
+        <div class="testimonials-slider" id="testimonialsSlider">
+          <article class="testimonial-card">
+            <div class="testimonial-user">
+              <span class="testimonial-avatar">👩🏼</span>
+              <div>
+                <h4>Sarah Jenkins</h4>
+                <small>Product Designer</small>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "I've tried every messenger out there, but Telegraph is on another level. The UI is incredibly clean, and knowing my data is fully encrypted gives me complete peace of mind."
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-user">
+              <span class="testimonial-avatar">👨🏾</span>
+              <div>
+                <h4>Michael Chang</h4>
+                <small>Software Engineer</small>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "The speed is what blew me away. Messages deliver instantly, and the group chat management is flawless. The Web App feels just as smooth as the mobile version!"
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-user">
+              <span class="testimonial-avatar">👩🏻</span>
+              <div>
+                <h4>Anna Kovalenko</h4>
+                <small>Journalist</small>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "As a journalist, confidentiality is everything to me. Telegraph’s no-ads and no-trackers policy is exactly what the modern internet needs. Highly recommended."
+            </p>
+          </article>
+        </div>
+
+        <button class="slider-btn next-btn" id="nextBtn" aria-label="Вперед">›</button>
+      </div>
+    </section>
+
+    <footer class="footer container">
+      <p>© Telegraph. 2020 – All rights reserved.</p>
+      <nav>
+        <a href="https://twitter.com" target="_blank">Twitter</a>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+        <a href="https://facebook.com" target="_blank">Facebook</a>
+      </nav>
+    </footer>
+  </main>
+
+  <button class="side-feedback-btn" id="openReviewModalBtn">✍️ Оставить отзыв</button>
+
+  <div class="modal" id="reviewModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="close-modal" id="closeReviewModalBtn" aria-label="Закрыть">×</button>
+      <h2>Leave Your Review</h2>
+      <p>Заполните анкету, чтобы ваш отзыв появился на главной странице в слайдере.</p>
+      <form id="reviewForm">
+        <input type="text" id="reviewFirstName" placeholder="Имя" required>
+        <input type="text" id="reviewLastName" placeholder="Фамилия" required>
+        <input type="email" id="reviewEmail" placeholder="Электронная почта" required>
+        <textarea id="reviewText" placeholder="Ваш отзыв..." rows="4" required></textarea>
+        <button type="submit" class="btn">Опубликовать отзыв</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="betaModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="close-modal" id="closeBetaModalBtn" aria-label="Закрыть">×</button>
+      <h2>Join Telegraph Beta</h2>
+      <p id="betaModalDesc">Оставьте email — мы сообщим, когда бета станет доступна.</p>
+      <form id="betaForm">
+        <input id="email" type="email" placeholder="you@example.com" required>
+        <button class="btn" type="submit" id="betaSubmitBtn">Join Beta</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="index.js"></script>
+</body>
+</html>
